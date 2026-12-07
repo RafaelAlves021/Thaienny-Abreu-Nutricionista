@@ -1,0 +1,86 @@
+@media(max-width:1120px){
+  .site-nav{gap:.25rem}
+  .site-nav a{font-size:.75rem}
+  .brand-name{display:none}
+}
+@media(max-width:940px){
+  :root{--header:66px;--gutter:clamp(1rem,4vw,2.75rem)}
+  .header-inner{flex-wrap:wrap;gap:0 .7rem}
+  .brand-name{display:block}
+  .site-header.enhanced .menu-toggle{display:grid;margin-left:auto}
+  .site-header .button-header{display:none}
+  .site-nav{order:3;width:100%;flex-wrap:wrap;padding-bottom:.5rem}
+  .nav-pending .site-nav,.site-header.enhanced .site-nav{display:none}
+  .site-header.enhanced.menu-open .site-nav{display:grid;position:absolute;top:100%;inset-inline:0;background:#193c36;padding:.45rem var(--gutter) 1rem;box-shadow:0 14px 18px #162f2933;max-height:calc(100dvh - var(--header));overflow:auto}
+  .site-header.enhanced .site-nav a{font-size:.96rem;border-bottom:1px solid #b9cfc52b}
+  .site-header.enhanced .site-nav a[aria-current]::after{display:none}
+  .hero h1{font-size:clamp(2.75rem,7.4vw,5rem)}
+  .hero-grid{gap:1.1rem}
+  .hero-visual{padding-inline:1rem}
+  .desktop-break{display:none}
+  .bento .specialty-card{grid-column:span 4}
+  .bento .specialty-1,.bento .specialty-2{grid-column:span 6}
+}
+@media(max-width:690px){
+  :root{--block:3.65rem;--gutter:clamp(1rem,5vw,2rem)}
+  html{scroll-padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+  body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
+  .hero-grid,.split,.journey-grid,.plan-grid,.faq-grid,.contact-grid{grid-template-columns:minmax(0,1fr)}
+  .split{gap:1.75rem}
+  .hero-grid{padding-top:2.5rem;gap:2.35rem}
+  .hero h1{font-size:clamp(2.75rem,10.6vw,4.7rem);max-width:12.6ch}
+  .hero h1 em{white-space:normal}
+  .hero-intro{margin-bottom:1rem}
+  .desktop-break{display:initial}
+  .hero-actions{margin-top:1.2rem}
+  .hero-actions .button{min-height:48px;padding-inline:.92rem}
+  .hero-visual{width:min(100%,30rem);margin-inline:auto;padding-inline:1.55rem}
+  .hero-frame{aspect-ratio:1.27;outline-offset:5px}
+  .hero-orbit{width:110%;right:-4%}
+  .hero-foot{font-size:.67rem;flex-wrap:wrap;justify-content:flex-start;gap:.22rem 1rem;padding-block:.55rem;min-height:44px}
+  .hero-note{bottom:21%}
+  .hero-online{bottom:11%;right:.15rem}
+  .stats{grid-template-columns:1fr 1fr;gap:1rem 0}
+  .stats>div:nth-child(3){border-left:0;padding-left:0}
+  .stats dd{line-height:1.3}
+  .schools{margin-top:1rem}
+  .journey-grid{margin-top:1.2rem}
+  .journey-panels{min-height:18rem}
+  .portrait-art{order:2;min-height:16rem;max-height:32rem;aspect-ratio:1}
+  .training-grid{grid-template-columns:1fr;margin-top:1.8rem;gap:.55rem}
+  .training-grid li{padding:.85rem 0}
+  .training-grid li p{margin-bottom:0}
+  .plan-nodes{min-height:16rem;gap:.5rem 3.1rem}
+  .plan-network{min-height:16rem}
+  .process-grid,.editorial-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .editorial-card:last-child{grid-column:span 2}
+  .editorial-card:last-child img{aspect-ratio:2.4}
+  .social-inner{display:grid}
+  .social-inner .button{justify-self:start}
+  .mobile-booking{display:flex;position:fixed;z-index:15;inset:auto 0 0;background:#163832f5;border-top:1px solid #769a89;padding:.55rem max(1rem,env(safe-area-inset-right)) calc(.55rem + env(safe-area-inset-bottom)) max(1rem,env(safe-area-inset-left))}
+  .mobile-booking .button{width:100%;min-height:47px}
+  .floating-wa{display:none}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .footer-grid>div{grid-column:span 2}
+  .footer-bottom{flex-direction:column;gap:.28rem}
+}
+@media(max-width:480px){
+  .comparison,.editorial-grid{grid-template-columns:1fr}
+  .editorial-card:last-child{grid-column:auto}
+  .editorial-card:last-child img{aspect-ratio:1.66}
+  .bento .specialty-card{grid-column:span 6;min-height:0}
+  .bento .specialty-1,.bento .specialty-2{grid-column:span 12}
+  .specialty-card h3{font-size:1.08rem;overflow-wrap:anywhere}
+}
+@media(max-width:354px){
+  .hero h1{font-size:2.56rem}
+  .bento .specialty-card{grid-column:span 12}
+  .hero-visual{padding-inline:1rem}
+  .visual-label{letter-spacing:.015em}
+  .hero-intro{letter-spacing:.075em}
+}
+
+@media(max-width:375px){
+  .process-grid{grid-template-columns:1fr}
+  .device-screen small{max-width:18ch;margin-inline:auto}
+}

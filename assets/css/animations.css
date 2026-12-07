@@ -1,0 +1,11 @@
+html{scroll-behavior:smooth}
+@keyframes menu-in{from{opacity:.45;transform:translateY(-7px)}to{opacity:1;transform:none}}
+@keyframes panel-in{from{opacity:.65;transform:translateY(5px)}to{opacity:1;transform:none}}
+@keyframes trace-in{from{stroke-dashoffset:160}to{stroke-dashoffset:0}}
+.menu-open .site-nav{animation:menu-in .22s ease-out}
+[data-tab-changed] [role=tabpanel]:not([hidden]){animation:panel-in .24s ease-out}
+.plan-network[data-tab-changed] svg path{stroke-dasharray:160 12;animation:trace-in .45s var(--ease)}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+
